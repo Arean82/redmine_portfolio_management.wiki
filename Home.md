@@ -6,14 +6,14 @@
 
 `Vagrant.configure(VAGRANTFILE_API_VERSION) do |config|`
   `config.vm.box = "onozaty/redmine-3.2"`
-  
+  ``
   `config.vm.provider "virtualbox" do |vb|`
      `# Show the VM GUI when it starts`
      `#vb.gui = true  `
      `# Total allocated memory`
      `vb.memory = "1024"`
   `end`
-  
+  ``
   `#######  Development Machine  ########`
   `config.vm.define :rails do |build_config|`
     `build_config.vm.hostname = "rails"`
