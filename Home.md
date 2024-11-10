@@ -4,7 +4,7 @@
 
 ### Vagrant file:
 
-``Vagrant.configure(VAGRANTFILE_API_VERSION) do |config|`
+`Vagrant.configure(VAGRANTFILE_API_VERSION) do |config|`
   `config.vm.box = "onozaty/redmine-3.2"`
   
   `config.vm.provider "virtualbox" do |vb|`
@@ -27,7 +27,7 @@
     `end    `
   `end`
 `end`
-```
+
 
 
 ### Additional Configuration for the Development Environment:
